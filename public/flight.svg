@@ -1,0 +1,36 @@
+<svg viewBox="0 0 464 202" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wing" x1="166" y1="75" x2="309" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb353"/><stop offset=".54" stop-color="#ff9139"/><stop offset="1" stop-color="#ff7024"/>
+    </linearGradient>
+    <linearGradient id="front" x1="239" y1="88" x2="267" y2="153" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff7825"/><stop offset="1" stop-color="#ff5411"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="194" y1="112" x2="278" y2="77" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f26619"/><stop offset="1" stop-color="#bd330b"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#e5f1ff"/><stop offset="1" stop-color="#f5f9ff"/></linearGradient>
+    <path id="star" d="M0-12C1.4-3.6 3-2 10 0 3 1.6 1.5 4 0 12-1.6 4-3 1.6-10 0-3-2-1.5-3.6 0-12Z"/>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".73" numOctaves="3" stitchTiles="stitch"/></filter>
+    <clipPath id="cut"><path d="M151 79 315 20 264 162 221 126 192 149 194 103Z"/></clipPath>
+  </defs>
+  <g fill="url(#cloud)">
+    <path d="M24 104c1-6 6-11 13-10 0-13 13-23 25-19 9-24 47-19 47 10 13-5 24 4 25 12 8 0 13 3 15 7Z"/>
+    <path d="M316 146c2-7 8-11 16-10 1-10 10-18 21-15 7-28 48-26 51 8 12-3 22 3 24 12q10-1 13 5Z"/>
+  </g>
+  <path stroke="#dbeaff" stroke-width="2" stroke-linecap="round" d="M54 112h32m7 0h7m261 43h34m-43 0h-4"/>
+  <path d="M13 160c46 26 105 21 124-3 22-27-20-37-21-11-1 37 55 28 78-5" stroke="#ff9959" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5.7 7.5"/>
+  <g stroke-linejoin="round" stroke-width="2.8">
+    <path d="M194 103 192 149 315 20Z" fill="url(#fold)" stroke="#e95316"/>
+    <path d="M192 149 221 126 209 116Z" fill="#b93b11" stroke="#b93b11"/>
+    <path d="M151 79 315 20 194 103Z" fill="url(#wing)" stroke="url(#wing)"/>
+    <path d="M209 116 315 20 264 162Z" fill="url(#front)" stroke="url(#front)"/>
+  </g>
+  <path d="M151 79 194 103 315 20 195 100Z" fill="#ffca84" opacity=".85"/>
+  <path d="M192 149 209 116 315 20 210 118Z" fill="#ffb052"/>
+  <path d="M210 116 315 20 264 162 262 158 310 27Z" fill="#ffa24b" opacity=".59"/>
+  <g clip-path="url(#cut)" opacity=".21" style="mix-blend-mode:soft-light"><path filter="url(#paper)" fill="white" d="M146 16h174v150H146z"/></g>
+  <g fill="#ff8a2f"><use href="#star" transform="translate(138 45) scale(.94)"/><use href="#star" transform="translate(333 104) scale(.68)"/><circle cx="80" cy="136" r="2.4"/><circle cx="372" cy="42" r="2.3"/></g>
+  <g fill="#8bb9fa"><use href="#star" transform="translate(355 65) scale(1.05)"/><use href="#star" transform="translate(164 120) scale(.56)"/><circle cx="95" cy="36" r="2"/><circle cx="310" cy="158" r="2.4"/></g>
+  <path stroke="#ffb87b" stroke-width="2.7" stroke-linecap="round" d="m305 4 2 5m17 2 6-6m-3 20 7-1"/>
+</svg>
